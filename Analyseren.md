@@ -25,4 +25,47 @@ b-RAIN is het project van SPATwater rondom het koppelen van weerberichten aan wa
 b-RAIN heeft niet genoeg geld om hun project te realiseren. D.m.v. website wil b-RAIN graag investeerders en potentiële klanten bereiken.
 
 ### Doelstelling
-b-RAIN wil een website waar hun project op een leuke, niet te zakelijke manier gepresenteerd wordt. Algemene informatie en artikelen over het project moet op deze
+b-RAIN wil een website waar hun project op een leuke, niet te zakelijke manier gepresenteerd wordt. Algemene informatie en artikelen over het project moet op deze website weergeven worden. Investeerders en potentiële klanten moeten makkelijk contact op kunnen nemen. Er moet ook een verwijzing naar SPATwater komen.
+
+### Oplevering
+De eindoplevering voor de website zal plaats vinden op:
+
+
+21 december 2023
+Ook hebben wij drie tussenopleveringen. Deze zullen plaats vinden op:
+
+
+12 oktober 2023
+
+
+2 november 2023
+
+
+30 november 2023
+
+Door middel van een presentatie op de locatie van SPATwater presenteren wij onze voortgang/ eindproduct van de website.
+Randvoorwaarden
+
+
+Huisstijl van SPATwater
+
+
+Geen zakelijke tekst
+
+
+Niet te veel tekst
+
+
+Content wordt aangeleverd door b-RAIN
+
+### Gebruikers van het eindproduct
+
+
+Potentiële klanten
+
+
+Investeerders
+
+
+### Relatie met andere projecten
+b-RAIN is een project van SPATwater.
